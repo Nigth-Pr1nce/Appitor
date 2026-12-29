@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller / C# / release artifacts
+build/
+dist/
+*.spec
+Monitor.exe
+MonitorLink-Windows.zip
+MonitorLink-Download/
+
+# Downloaded/redundant vendor archives (keep vendor/iproxy/ for builds)
+libimobile-suite-w64.zip
+vendor/libimobiledevice-windows/
+
+# Logs and diagnostics
+*.log
+monitorlink-capture-diagnostic.png
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+* text=auto
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.py text eol=lf
+*.swift text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+
+*.exe binary
+*.dll binary
+*.ico binary
+*.zip binary
+*.png binary

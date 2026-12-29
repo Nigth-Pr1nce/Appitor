@@ -1,0 +1,4 @@
+Windows USB tunnelling binaries are from jrjr/libimobiledevice-windows release v20261101-74585f8.
+Release asset: https://github.com/jrjr/libimobiledevice-windows/releases/download/v20261101-74585f8/libimobile-suite-latest_w64.zip
+SHA-256: b456e396866744190009d6193d6cc383e23473addd6f8b7f467de36d6abb631f
+License: GNU LGPL v2.1 (see LICENSE). Apple Mobile Device Support from Apple Devices or iTunes is still required for USB device communication.
